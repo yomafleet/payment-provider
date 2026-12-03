@@ -41,7 +41,7 @@ trait Precreate
             'title'           => $payload['title'],
             'total_amount'    => $payload['amount'],
             'trans_currency'  => KpayConfig::CURRENCY,
-            'timeout_express' => KpayConfig::TIMEOUT,
+            'timeout_express' => $this->getConfig('timeout') ?: KpayConfig::TIMEOUT,
             'callback_info'   => $callbackInfo,
         ];
 

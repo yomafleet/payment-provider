@@ -16,6 +16,9 @@ class KpayConfig
 
     public const CURRENCY = 'MMK';
 
+    /**
+     * Default precreate timeout, used when `payment.kpay.timeout` is not set.
+     */
     public const TIMEOUT = '60m';
 
     public const PAYLOAD_WRAP_KEY = 'Request';
